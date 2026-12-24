@@ -9,11 +9,12 @@ special_bonds   lj 0.0 1.0 1.0
 bond_coeff      1 30.0 1.5 1.0 1.0
 
 pair_style      lj/cut 1.122462048309373
+comm_modify     cutoff 2.5
 pair_modify     shift yes
 pair_coeff      1 1 1.0 1.0 1.122462048309373
 
 neighbor        0.4 bin
-neigh_modify    every 1 delay 0 check yes
+neigh_modify    delay 5 every 1 check yes
 
 timestep        0.012
 
