@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='680' viewBox='0 0 900 680'><rect width='100%' height='100%' fill='white'/><style>text{font-family:Arial,sans-serif;fill:#172033}.grid{stroke:#dbe2ea}</style><text x='450' y='35' text-anchor='middle' font-size='23' font-weight='bold'>Linear chain scaling</text>
+<line class='grid' x1='100' y1='80' x2='100' y2='580'/><text x='100' y='605' text-anchor='middle' font-size='13'>3.91</text>
+<line class='grid' x1='100' y1='580' x2='800' y2='580'/><text x='85' y='585' text-anchor='end' font-size='13'>3.17</text>
+<line class='grid' x1='275' y1='80' x2='275' y2='580'/><text x='275' y='605' text-anchor='middle' font-size='13'>4.3</text>
+<line class='grid' x1='100' y1='455' x2='800' y2='455'/><text x='85' y='460' text-anchor='end' font-size='13'>3.62</text>
+<line class='grid' x1='450' y1='80' x2='450' y2='580'/><text x='450' y='605' text-anchor='middle' font-size='13'>4.68</text>
+<line class='grid' x1='100' y1='330' x2='800' y2='330'/><text x='85' y='335' text-anchor='end' font-size='13'>4.08</text>
+<line class='grid' x1='625' y1='80' x2='625' y2='580'/><text x='625' y='605' text-anchor='middle' font-size='13'>5.07</text>
+<line class='grid' x1='100' y1='205' x2='800' y2='205'/><text x='85' y='210' text-anchor='end' font-size='13'>4.54</text>
+<line class='grid' x1='800' y1='80' x2='800' y2='580'/><text x='800' y='605' text-anchor='middle' font-size='13'>5.46</text>
+<line class='grid' x1='100' y1='80' x2='800' y2='80'/><text x='85' y='85' text-anchor='end' font-size='13'>4.99</text>
+<line x1='100' y1='580' x2='800' y2='580' stroke='#334155'/><line x1='100' y1='80' x2='100' y2='580' stroke='#334155'/><line x1='100' y1='588.796289322756' x2='800' y2='79.9677780736715' stroke='#dc2626' stroke-width='2'/>
+<circle cx='136.215614185803' cy='558.089202695781' r='7' fill='#2563eb'/><text x='144.215614185803' y='548.089202695781' font-size='13'>N=54</text>
+<circle cx='450' cy='343.146101094641' r='7' fill='#2563eb'/><text x='458' y='333.146101094641' font-size='13'>N=108</text>
+<circle cx='763.784385814197' cy='101.91079730422' r='7' fill='#2563eb'/><text x='771.784385814197' y='91.9107973042196' font-size='13'>N=216</text>
+<text x='450' y='640' text-anchor='middle' font-size='15'>ln(N)</text><text x='25' y='330' transform='rotate(-90 25 330)' text-anchor='middle' font-size='15'>ln(&lt;Rg²&gt;)</text><text x='450' y='590' text-anchor='middle' font-size='15'>fit slope = 1.2015; ν = 0.6007</text></svg>
+
