@@ -34,8 +34,6 @@ Ring_polymer/
 ├── generate_ring.py             # Generate initial ring-polymer data files
 ├── analysis.py                  # Compare linear and ring simulation results
 ├── part2.py                     # Theoretical graph/Laplacian calculation
-│
-├── results.csv                  # Simulation comparison results
 ├── Rg2_time_series.png          # Time evolution of Rg²
 ├── gMD_vs_N.png                 # MD contraction factor versus N
 │
